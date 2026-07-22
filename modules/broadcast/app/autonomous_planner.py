@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 app/autonomous_planner.py -- 자율 행동 플래너 믹스인
 

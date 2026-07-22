@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 app/chat_engine.py — 시온(sion) 캐릭터 채팅 엔진
 
