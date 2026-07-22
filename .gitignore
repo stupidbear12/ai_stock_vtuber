@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.bat
+!start-all.bat
+!stop-all.bat
+!check-ollama.bat
+
+# Live2D 바이너리 / 라이선스 제한 파일
+*.moc3
+modules/live2d/static/models/**/*.png
+modules/live2d/static/cubism/live2dcubismcore.min.js
+
+# Node.js 의존성
+node_modules/
+
+# 기존 레거시 폴더 (old/) 내 라이선스 제한 파일
+old/live2d_web/models/**/*.png
+old/live2d_web/cubism/live2dcubismcore.min.js
+
+# 레거시 데이터 디렉토리
+old/data/raw/
+old/data/processed/
+old/data/*.zip
+old/checkpoints/
+old/samples/
+old/data/*_log.txt
+old/data/*_complete.txt
+
+# VTube Studio 인증 토큰 (민감 정보)
+vts_token.json
+
+# 모듈 출력 / 대용량 파일
+modules/*/output/
+llama.cpp/
+merge_log.txt
+merge_err.txt
+*.gguf
+
+# 대용량 데이터셋 / 학습 데이터 (git-lfs 별도 관리)
+modules/chat/data/*.jsonl
+modules/chat/data/chroma_db/
+modules/chat/data/chromadb/
+chromadb_data/
+
+# ACE-Step 모델 디렉토리 (대용량 바이너리)
+ACE-Step-1.5/
+
+# 캐시 디렉토리
+cache/
+
+# 임시 테스트 파일
+test_*.mp3
+test_*.wav
+
+# 로그 파일
+*.log
+logs_*.txt
+
+# start-all.ps1 / stop-all.ps1 실행 상태
+.run/
+
+# Training — 대용량 모델/데이터 제외 (스크립트만 추적)
+training/sion-finetuned/
+training/sion-merged/
+training/sion-gguf/
+training/llama.cpp/
+training/*.jsonl
+training/*.json
+training/*.xlsx
+training/*.log
+training/*.txt
+training/__pycache__/
+
+# modules/training — 대용량 데이터/모델 제외 (스크립트만 추적)
+modules/training/data/
+modules/training/*.txt
+modules/training/*.log
+!modules/training/run_krew_train.bat
+
+# Broadcast 토큰 (민감 정보)
+modules/broadcast/app/chzzk_tokens.json
+
+# Claude/Cursor 설정
+.claude/
+.cursorignore
+
+# Zeroth/voice dataset (large)
+/data/
+
+# Voice test output
+modules/voice/data/test_output/
+
+# Training deploy scripts
+modules/training/auto_deploy*.ps1
+modules/training/*.err
+
+# Stockfish 바이너리 (대용량)
+modules/chess/stockfish/
+
+modules/browser_agent/data/
+modules/data/
